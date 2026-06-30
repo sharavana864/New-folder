@@ -1,4 +1,4 @@
-# Quantum Randomness Laboratory
+# Quantum Randomness 
 
 A beginner-friendly Quantum Computing mini project built using **Python** and **Qiskit**. This project demonstrates how quantum superposition can be used to generate truly random numbers and compares them with classical pseudo-random number generation.
 
